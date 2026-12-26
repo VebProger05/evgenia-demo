@@ -98,7 +98,7 @@ h2 em{color:var(--accent)}
 .about .pair{grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,106px)}
 .about h2{font-size:clamp(32px,3.16vw,53px);line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
 .about h2 em{display:block;margin-top:.11em}
-.about h2 span{font:normal .56em/1 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;vertical-align:.12em}
+.about h2 span,.corporate h2 span{font:normal .56em/1 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;vertical-align:.12em}
 .about .copy>p:not(.eyebrow){max-width:36em;line-height:1.67}
 .about .copy>button{margin-top:22px}
 .portrait{position:relative;width:89%;margin-left:6%}
@@ -109,7 +109,7 @@ h2 em{color:var(--accent)}
 .weddings .copy{padding-left:2vw}
 .weddings .solid{background:var(--accent);color:white}
 .weddings .solid:hover{background:#793632}
-.weddings h2 em,.corporate h2 em{display:block;margin-left:.65em}
+.weddings h2 em{display:block;margin-left:.65em}
 .wedding-photos{position:relative;aspect-ratio:1;width:100%}
 .orbit{position:absolute;inset:13% -8% 13% -6%;border:1px solid #b27c7270;border-radius:50%;transform:rotate(-42deg)}
 .orbit:before,.orbit:after{content:'';width:10px;height:10px;border-radius:50%;background:#bb8c7b;left:-5px;top:50%;position:absolute}
@@ -127,6 +127,10 @@ h2 em{color:var(--accent)}
 .corporate-bg img{object-position:50% 46%}
 .corporate .pair{gap:4vw;min-height:min(64vw,1020px)}
 .corporate .copy{grid-column:2}
+.corporate h2{font-size:clamp(33px,3.55vw,55px);line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
+.corporate h2 em{display:block;margin-top:.11em}
+.corporate .copy>p:not(.eyebrow){max-width:35em;line-height:1.66}
+.corporate .choices{margin-top:24px}
 .choices{display:flex;flex-wrap:wrap;gap:22px 30px;align-items:center}
 .choices .link{color:var(--silk);gap:7px}
 .choices .link .ico{color:var(--gold);width:15px}
@@ -312,7 +316,7 @@ textarea{resize:vertical}
   .portrait{width:min(90%,400px);margin:auto}
   .portrait img{aspect-ratio:1/1.08}
   .weddings .pair{gap:34px}
-  .weddings h2 em,.corporate h2 em,.faq h2 em{display:inline;margin:0}
+  .weddings h2 em,.faq h2 em{display:inline;margin:0}
   .wedding-photos{width:min(97%,420px);margin:auto}
   .wedding-photos .caption{font-size:clamp(16px,4.55vw,22px)}
   .polaroid .play{width:46px;height:46px}
@@ -320,6 +324,7 @@ textarea{resize:vertical}
   .corporate-bg img{object-position:50% 39%}
   .corporate .pair{padding-top:clamp(288px,77vw,400px)}
   .corporate .copy{grid-column:1}
+  .corporate h2{font-size:clamp(25px,8.05vw,42px)}
   .row-heading{gap:12px}
   .reels{margin-right:calc(-1 * var(--gutter));padding-right:var(--gutter)}
   .reel{flex-basis:min(70vw,285px)}
