@@ -206,6 +206,14 @@
   const message = $('#message');
   const status = $('#status');
   const share = $('#share');
+  const channels = $('#contact .channels').cloneNode(true);
+  $('#sendHelp').after(channels);
+  const telegram = channels.querySelector('[data-channel="telegram"]');
+  const telegramProfile = telegram.href;
+  function prepareDraft() {
+    const text = message.value.trim();
+    telegram.href = text ? telegramProfile + '?text=' + encodeURIComponent(text) : telegramProfile;
+  }
   const giftNote = 'Хочу обсудить именную песню в подарок.';
   const date = form.elements.date;
   const today = new Date();
@@ -244,10 +252,11 @@
       when ? 'Подскажите, пожалуйста, свободны ли вы в эту дату и сколько будет стоить проведение?' : 'Подскажите, пожалуйста, сколько будет стоить проведение и какие даты у вас свободны?'
     ].join('\n');
     share.hidden = !navigator.share || !!(navigator.canShare && !navigator.canShare({text: message.value}));
+    prepareDraft();
     showStep(true);
   });
   $('#back').addEventListener('click', () => showStep(false));
-  message.addEventListener('input', () => { status.textContent = ''; });
+  message.addEventListener('input', () => { status.textContent = ''; prepareDraft(); });
 
   $('#copyMessage').addEventListener('click', async () => {
     if (!message.value.trim()) { status.textContent = 'Сначала введите текст сообщения.'; return; }
